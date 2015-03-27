@@ -1,7 +1,6 @@
-# Elements and divs
+# Instruction block divs and class names
 
-
-## generic lasses
+## Generic classes
 
 * class **stgr_block** to mark the outermost div of a instruction blocks
 * class **stgr_content** for divs where text can be added
@@ -64,6 +63,27 @@
         <div class="stgr_column">
             <!-- blocks -->
         </div>
+    </div>
+</div>
+```
+
+```html
+<div class="stgr_block stgr_branch">
+    <div class="stgr_condition stgr_content">
+        <!-- content -->
+    </div>
+    <div class="stgr_switch-body">
+        <div class="stgr_column">
+            <!-- blocks -->
+        </div>
+        <div class="stgr_column">
+            <!-- blocks -->
+        </div>
+                </div>
+        <div class="stgr_column">
+            <!-- blocks -->
+        </div>
+        <!-- ... -->
     </div>
 </div>
 ```
