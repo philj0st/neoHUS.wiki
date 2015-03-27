@@ -89,3 +89,9 @@
     </div>
 </div>
 ```
+
+## Empty
+
+<div class="stgr_empty">
+    <!-- no content -->
+</div>
