@@ -67,6 +67,8 @@
 </div>
 ```
 
+## Switch
+
 ```html
 <div class="stgr_block stgr_branch">
     <div class="stgr_condition stgr_content">
