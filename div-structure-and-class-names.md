@@ -1,11 +1,9 @@
-# Instruction block divs and class names
-
-## Generic classes
+# Generic classes
 
 * class **stgr_block** to mark the outermost div of a instruction blocks
 * class **stgr_content** for divs where text can be added
 
-## Sequence
+# Sequence
 
 ```html
 <div class="stgr_block stgr_seq stgr_content">
@@ -13,7 +11,7 @@
 </div>
 ```
 
-## Subroutine
+# Subroutine
 
 ```html
 <div class="stgr_block stgr_sub">
@@ -23,7 +21,7 @@
 </div>
 ```
 
-## While
+# While
 
 ```html
 <div class="stgr_block stgr_loop">
@@ -49,7 +47,7 @@
 </div>
 ```
 
-## If
+# If
 
 ```html
 <div class="stgr_block stgr_branch">
@@ -67,7 +65,7 @@
 </div>
 ```
 
-## Switch
+# Switch
 
 ```html
 <div class="stgr_block stgr_branch">
@@ -90,8 +88,10 @@
 </div>
 ```
 
-## Empty
+# Empty
 
+```html
 <div class="stgr_empty">
     <!-- no content -->
 </div>
+```
