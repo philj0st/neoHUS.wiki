@@ -50,15 +50,19 @@
 # If
 
 ```html
-<div class="stgr_block stgr_branch">
+<div class="stgr_block stgr_if">
     <div class="stgr_condition stgr_content">
         <!-- content -->
     </div>
     <div class="stgr_switch-body">
         <div class="stgr_column">
+            <div class="stgr_case stgr_content">
+            </div>
             <!-- blocks -->
         </div>
         <div class="stgr_column">
+            <div class="stgr_case stgr_content">
+            </div>
             <!-- blocks -->
         </div>
     </div>
@@ -68,19 +72,31 @@
 # Switch
 
 ```html
-<div class="stgr_block stgr_branch">
+<div class="stgr_block stgr_switch">
     <div class="stgr_condition stgr_content">
         <!-- content -->
     </div>
     <div class="stgr_switch-body">
         <div class="stgr_column">
+            <div class="stgr_case stgr_content">
+                <!-- content -->
+            </div>
             <!-- blocks -->
         </div>
         <div class="stgr_column">
+            <div class="stgr_case stgr_content">
+                <!-- content -->
+            </div>
             <!-- blocks -->
         </div>
                 </div>
         <div class="stgr_column">
+            <div class="stgr_case stgr_content">
+                <!-- content -->
+            </div>
+            <div class="stgr_case stgr_content">
+                <!-- content -->
+            </div>
             <!-- blocks -->
         </div>
         <!-- ... -->
